@@ -1,18 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --color-body: #B6BBC4;
-    --color-heading: #F0ECE5;
-    --color-base: #161A30;
-    --color-base2: #31304D;
-    --color-brand: #FFCF96;
-    --color-brand2: #FF8080;
+    --color-body: #AAB7C4;
+    --color-heading: #F5F8FA;
+    --color-base: #111827;
+    --color-base2: #1C2A3A;
+    --color-brand: #63E6BE;
+    --color-brand2: #F4B860;
     --sidbar-width: 240px;
-    --font-base: "Bai Jamjuree";
+    --font-base: "Manrope";
 }
 
 body {
-    background-color: var(--color-base2);
+    background:
+        radial-gradient(circle at 82% 10%, rgba(99, 230, 190, 0.055), transparent 22rem),
+        var(--color-base2);
     color: var(--color-body);
     font-family: var(--font-base), sans-serif;
 }
@@ -95,6 +97,22 @@ img {
     color: var(--color-brand);
 }
 
+@media (max-width: 991px) {
+    .hero-metrics {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 575px) {
+    .hero-metrics {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-metrics div {
+        min-height: 70px;
+    }
+}
+
 @media (min-width: 992px) {
     .navbar {
         min-height: 100vh;
@@ -105,7 +123,8 @@ img {
     }
 
     .navbar-brand img {
-        border: 8px solid var(--color-brand);
+        border: 6px solid var(--color-brand);
+        box-shadow: 0 0 0 6px rgba(99, 230, 190, 0.08);
     }
 
     /* CONTENT WRAPPER */
@@ -153,6 +172,55 @@ img {
     width: 100%;
 }
 
+.hero-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 150px));
+    gap: 12px;
+    margin: 28px 0 8px;
+}
+
+.hero-metrics div {
+    min-height: 82px;
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 8px;
+    background: rgba(17, 24, 39, 0.42);
+}
+
+.hero-metrics strong,
+.hero-metrics span {
+    display: block;
+}
+
+.hero-metrics strong {
+    color: var(--color-brand);
+    font-size: 1.55rem;
+    line-height: 1.1;
+}
+
+.hero-metrics span {
+    margin-top: 6px;
+    color: var(--color-heading);
+    font-size: 0.78rem;
+}
+
+.credential-label {
+    display: inline-block;
+    color: var(--color-brand);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.review {
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.service,
+.card-custom {
+    border: 1px solid rgba(255, 255, 255, 0.055);
+}
+
 /* CARD */
 .card-custom .card-custom-image {
     overflow: hidden;
@@ -184,6 +252,19 @@ img {
 
 #contact input.form-control {
     height: 44px;
+}
+
+#contact-status.success {
+    color: var(--color-brand);
+}
+
+#contact-status.error {
+    color: #FF8080;
+}
+
+#contact-submit:disabled {
+    cursor: wait;
+    opacity: 0.75;
 }
 
 /* SOCIAL ICONS */

@@ -1,3 +1,7 @@
-This is an interactive user friendly frontend project where you will get to know about my portfolio.
-Check out my website here - https://deep-chatterjee-11.github.io/Personal_Portfolio/
-Technologies/Frameworks used - HTML,CSS,Javascript,Bootstrap.
+# Deep Jyoti Chatterjee - Data Engineer Portfolio
+
+A responsive portfolio highlighting my Data Engineering experience, Azure/Databricks expertise, professional experience, certifications, education, and achievements.
+
+Live portfolio: https://deep-chatterjee-11.github.io/Personal_Portfolio/
+
+Built with HTML, CSS, JavaScript, and Bootstrap.
