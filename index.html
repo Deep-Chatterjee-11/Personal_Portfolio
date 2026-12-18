@@ -10,48 +10,28 @@
     <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="./assets/css/aos.css">
     <link rel="stylesheet" href="./assets/css/line-awesome.min.css">
-    <link rel="stylesheet" href="./assets/css/style.css?v=20261217">
+    <link rel="stylesheet" href="./assets/css/style.css?v=20261218-metrics-visible">
 </head>
 
 <body data-bs-spy="scroll" data-bs-target=".navbar">
 
     <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-        <div class="container flex-lg-column">
-            <a class="navbar-brand mx-lg-auto mb-lg-4" href="#">
-                <span class="h3 fw-bold d-block d-lg-none">Deep Jyoti Chatterjee </span>
-                
-                <img src="./assets/images/Deep Chatterjee 2.jpeg" class="d-none d-lg-block rounded-circle" alt="A picture of Deep">
-            </a>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Primary navigation">
+        <div class="container-xxl px-lg-5">
+            <a class="navbar-brand" href="#home" aria-label="Deep Jyoti Chatterjee home">DJ<span>.</span></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto flex-lg-column text-lg-center">
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#home">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#services">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#work">Experience</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#reviews">Credentials</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#blog">Links</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact Me</a>
-                    </li>
-
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#work">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reviews">Credentials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blog">Links</a></li>
+                    <li class="nav-item"><a class="nav-link nav-contact" href="#contact">Contact</a></li>
                 </ul>
             </div>
         </div>
@@ -64,27 +44,48 @@
         <!-- HOME -->
         <section id="home" class="full-height px-lg-5">
 
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-10">
-                        <h1 class="display-4 fw-bold" data-aos="fade-up">Hi, I'm <span class="text-brand">Deep Jyoti Chatterjee</span>
-                            <br><span id="element2">Data Engineer</span>
-                        </h1>
-                        <br>
-                        <p class="lead mt-2 mb-4" data-aos="fade-up" data-aos-delay="300">
-                            Data Engineer with 1.5+ years of experience building scalable ETL/ELT pipelines and Medallion Architecture platforms across Azure and GCP. I work with PySpark, Databricks, Azure Data Factory, Delta Lake, Unity Catalog, SQL, Python, and production CI/CD workflows.
+            <div class="container-xxl">
+                <div class="row align-items-center gy-5">
+                    <div class="col-lg-8">
+                        <div class="location-pill" data-aos="fade-up"><i class="las la-map-marker"></i><span>Pune, India</span></div>
+                        <h1 class="hero-title" data-aos="fade-up">Hi, I'm <span>Deep Jyoti Chatterjee</span></h1>
+                        <p class="hero-role" data-aos="fade-up" data-aos-delay="150">Associate Data Engineer · <span id="element2">building modern data platforms</span></p>
+                        <p class="hero-lead" data-aos="fade-up" data-aos-delay="300">
+                            I build reliable ETL/ELT pipelines and lakehouse platforms across Azure and GCP, turning complex data into systems teams can trust.
                         </p>
-                        <div class="hero-metrics" data-aos="fade-up" data-aos-delay="450">
-                            <div><strong>1.5+</strong><span>Years experience</span></div>
-                            <div><strong>6+</strong><span>Business units</span></div>
-                            <div><strong>99%</strong><span>Migration accuracy</span></div>
+                        <div class="hero-actions" data-aos="fade-up" data-aos-delay="450">
+                            <a href="#work" class="btn btn-brand"><i class="las la-briefcase"></i><span>View experience</span></a>
+                            <a href="#contact" class="btn btn-outline-brand"><i class="las la-paper-plane"></i><span>Get in touch</span></a>
                         </div>
-                        <hr data-aos="fade-up">
-                        <div data-aos="fade-up" data-aos-delay="600">
-                            <a href="#work" class="btn btn-brand me-3">Explore My Experience</a>
-                            <a href="mailto:deepchatterjee0360@gmail.com" class="link-custom">Email Me</a>
+                        <div class="hero-socials" data-aos="fade-up" data-aos-delay="600">
+                            <a href="https://www.linkedin.com/in/deepjyoti11/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="lab la-linkedin-in"></i></a>
+                            <a href="https://github.com/Deep-Chatterjee-11" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="lab la-github"></i></a>
+                            <a href="mailto:deepchatterjee0360@gmail.com" aria-label="Email"><i class="las la-envelope"></i></a>
                         </div>
                     </div>
+                    <div class="col-lg-4" data-aos="fade-left" data-aos-delay="300">
+                        <div class="hero-profile-orbit">
+                            <div class="ring" aria-hidden="true"></div>
+                            <div class="hero-profile">
+                                <img src="./assets/images/Deep Chatterjee 2.jpeg" alt="Deep Jyoti Chatterjee">
+                            </div>
+                            <div class="orbit" aria-hidden="true">
+                                <span style="--a: 0deg"><i class="las la-database"></i></span>
+                                <span style="--a: 72deg"><i class="lab la-python"></i></span>
+                                <span style="--a: 144deg"><i class="las la-layer-group"></i></span>
+                                <span style="--a: 216deg"><i class="las la-cloud"></i></span>
+                                <span style="--a: 288deg"><i class="las la-chart-bar"></i></span>
+                            </div>
+                        </div>
+                        <div class="hero-particles" aria-hidden="true">
+                            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-metrics" data-aos="fade-up" data-aos-delay="450">
+                    <div><strong>1.5+</strong><span>Years experience</span></div>
+                    <div><strong>6+</strong><span>Business units</span></div>
+                    <div><strong>99%</strong><span>Migration accuracy</span></div>
                 </div>
             </div>
 
@@ -139,50 +140,64 @@
             <div class="container">
 
                 <div class="row pb-4" data-aos="fade-up">
-                    <div class="col-lg-9">
-                        <h6 class="text-brand">PROFESSIONAL EXPERIENCE</h6>
-                        <h1>Tredence | Associate Data Engineer</h1>
-                        <p class="text-brand mb-0">Pune | June 2025 - Present</p>
+                    <div class="col-lg-8">
+                        <h6 class="text-brand">EXPERIENCE</h6>
+                        <h1>Experience at Tredence</h1>
                     </div>
                 </div>
 
-                <div class="row gy-4">
-                    <div class="col-md-6" data-aos="fade-up">
-                        <div class="service p-4 bg-base rounded-4 shadow-effect h-100">
-                            <div class="iconbox rounded-4"><i class="las la-project-diagram"></i></div>
-                            <h4 class="mt-4 mb-3">Casey's - Data Engineering</h4>
-                            <p>Built and maintained end-to-end Azure Databricks and Azure Data Factory pipelines for ingestion, transformation, and workflow orchestration across business domains.</p>
+                <article class="experience-entry" data-aos="fade-up">
+                    <div class="experience-header">
+                        <div>
+                            <h3>Associate Data Engineer</h3>
+                            <p class="experience-company">Tredence · Pune, India</p>
+                        </div>
+                        <p class="experience-date">June 2025 – Present</p>
+                    </div>
+
+                    <p class="experience-project-heading">Key projects and responsibilities</p>
+                    <div class="experience-projects">
+                        <div class="experience-project" data-aos="fade-up">
+                            <span class="experience-domain">Retail</span>
+                            <h4>Casey's - Data Engineering</h4>
+                            <p>Built end-to-end Azure Databricks and Azure Data Factory pipelines for ingestion, transformation, and workflow orchestration across business domains.</p>
                             <p>Extended a metadata-driven framework with reusable pipelines and Databricks jobs, standardizing onboarding across 6+ business units.</p>
+                            <div class="experience-tags">
+                                <span>Azure Databricks</span><span>ADF</span><span>PySpark</span><span>Delta Lake</span>
+                            </div>
                         </div>
-                    </div>
 
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
-                        <div class="service p-4 bg-base rounded-4 shadow-effect h-100">
-                            <div class="iconbox rounded-4"><i class="las la-shield-alt"></i></div>
-                            <h4 class="mt-4 mb-3">Governance & Data Organization</h4>
-                            <p>Implemented Raw, Protected, and Purpose layers using Unity Catalog and ADLS, with BU-specific catalogs, storage containers, and Delta tables.</p>
-                            <p>Supported decentralized ownership and controlled access across development and production environments.</p>
+                        <div class="experience-project" data-aos="fade-up" data-aos-delay="150">
+                            <span class="experience-domain">Governance</span>
+                            <h4>Unity Catalog & Data Organization</h4>
+                            <p>Implemented Raw, Protected, and Purpose layers using Unity Catalog and ADLS with BU-specific catalogs, storage containers, and Delta tables.</p>
+                            <p>Enabled decentralized ownership and controlled access across development and production environments.</p>
+                            <div class="experience-tags">
+                                <span>Unity Catalog</span><span>ADLS</span><span>RBAC</span><span>Medallion</span>
+                            </div>
                         </div>
-                    </div>
 
-                    <div class="col-md-6" data-aos="fade-up">
-                        <div class="service p-4 bg-base rounded-4 shadow-effect h-100">
-                            <div class="iconbox rounded-4"><i class="las la-chart-line"></i></div>
-                            <h4 class="mt-4 mb-3">Monitoring & Data Quality</h4>
+                        <div class="experience-project" data-aos="fade-up">
+                            <span class="experience-domain">Operations</span>
+                            <h4>Monitoring & Data Quality</h4>
                             <p>Created automated monitoring checks and an interactive Databricks Operations Dashboard for job failures, data quality, and compute costs.</p>
                             <p>Improved missing-data detection lead time from 1.5 to 4+ hours.</p>
+                            <div class="experience-tags">
+                                <span>Databricks SQL</span><span>Monitoring</span><span>FinOps</span><span>Data Quality</span>
+                            </div>
                         </div>
-                    </div>
 
-                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
-                        <div class="service p-4 bg-base rounded-4 shadow-effect h-100">
-                            <div class="iconbox rounded-4"><i class="las la-exchange-alt"></i></div>
-                            <h4 class="mt-4 mb-3">Walmart - Databricks Migration</h4>
+                        <div class="experience-project" data-aos="fade-up" data-aos-delay="150">
+                            <span class="experience-domain">Migration</span>
+                            <h4>Walmart - Databricks Migration</h4>
                             <p>Contributed to an Azure-to-GCP migration covering 20 jobs, 50+ tables, and 50+ notebooks while preserving Unity Catalog structure.</p>
-                            <p>Achieved 99% validation accuracy and reduced job duration and data shuffling by 25% through cluster tuning and repartitioning.</p>
+                            <p>Achieved 99% validation accuracy and reduced job duration and data shuffling by 25% through tuning and repartitioning.</p>
+                            <div class="experience-tags">
+                                <span>Azure to GCP</span><span>Databricks</span><span>PySpark</span><span>Validation</span>
+                            </div>
                         </div>
                     </div>
-                </div>
+                </article>
 
             </div>
         </section>
@@ -192,69 +207,17 @@
         <section id="about" class="full-height px-lg-5">
             <div class="container">
 
-                <div class="row pb-4" data-aos="fade-up">
-                    <div class="col-lg-8">
-                        <h6 class="text-brand">ABOUT</h6>
-                        <h1>My Education & Experience</h1>
+                <div class="row align-items-center gy-5">
+                    <div class="col-lg-7" data-aos="fade-up">
+                        <h6 class="text-brand">ABOUT ME</h6>
+                        <h1>Hello, I'm Deep</h1>
+                        <p class="about-lead">I'm a data engineer who builds dependable pipelines and lakehouse platforms that turn complex data into systems teams can rely on.</p>
+                        <p class="about-copy">Most of my work uses <strong>Python, SQL and PySpark</strong> on <strong>Azure Databricks</strong>, ADF and Delta Lake. I focus on scalable ingestion, governance, monitoring and production-ready delivery.</p>
                     </div>
-                </div>
-
-                <div class="row gy-5">
-                    <div class="col-lg-6">
-
-                        <h3 class="mb-4" data-aos="fade-up" data-aos-delay="300">Education</h3>
-                        <div class="row gy-4">
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Bachelor of Technology</h4>
-                                    <p class="text-brand mb-2">National Institute of Technology, Durgapur | 2021 - 2025</p>
-                                    <p class="mb-0">CGPA: 8.77 | Durgapur, India</p>
-                                </div>
-                            </div>
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Class 12</h4>
-                                    <p class="text-brand mb-2">Army Public School, Mhow (2020)</p>
-                                    <p class="mb-0">CBSE Board, Percentage: 93.6%</p>
-                                </div>
-                            </div>
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Class 10th (All India Secondary School Examination)</h4>
-                                    <p class="text-brand mb-2">Army Public School, Mhow (2018)</p>
-                                    <p class="mb-0">CBSE Board, Percentage: 95.2%</p>
-                                </div>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="col-lg-6">
-
-                        <h3 class="mb-4" data-aos="fade-up" data-aos-delay="300">Experience</h3>
-                        <div class="row gy-4">
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Associate Data Engineer</h4>
-                                    <p class="text-brand mb-2">Tredence | June 2025 - Present</p>
-                                    <p class="mb-0">Azure data engineering, Databricks migration, metadata-driven pipelines, governance, monitoring, and FinOps.</p>
-                                </div>
-                            </div>
-
-                            <div class="col-12" data-aos="fade-up" data-aos-delay="600">
-                                <div class="bg-base p-4 rounded-4 shadow-effect">
-                                    <h4>Core Project Domains</h4>
-                                    <p class="text-brand mb-2">Casey's and Walmart</p>
-                                    <p class="mb-0">Data onboarding, Delta Lake, Unity Catalog, CI/CD, automated validation, cross-cloud migration, and PySpark optimization.</p>
-                                </div>
-                            </div>
-
-                           
+                    <div class="col-lg-5" data-aos="fade-left">
+                        <div class="about-focus-grid">
+                            <div><i class="las la-project-diagram"></i><h5>Lakehouse engineering</h5><p>ETL/ELT pipelines on Databricks and Delta Lake.</p></div>
+                            <div><i class="las la-shield-alt"></i><h5>Governance</h5><p>Unity Catalog, ADLS, access controls and data quality.</p></div>
                         </div>
                     </div>
                 </div>
@@ -270,64 +233,51 @@
                 <div class="row pb-4" data-aos="fade-up">
                     <div class="col-lg-8">
                         <h6 class="text-brand">CREDENTIALS</h6>
-                        <h1>Certifications & Recognition</h1>
+                        <h1>Certifications and education</h1>
                     </div>
                 </div>
 
-                <div class="row gy-4">
-
-                    <div class="col-md-4" data-aos="fade-up">
-                        <div class="review shadow-effect bg-base p-4 rounded-4 h-100">
-                            <p class="my-3">Validated proficiency in building, testing, and maintaining data pipelines on Databricks.</p>
-                            <div class="person">
-                                <span class="credential-label">DATABRICKS</span>
-                                <h5 class="mt-2 mb-1">Certified Data Engineer Associate</h5>
-                                <p class="mb-0">Databricks certification</p>
-                            </div>
+                <div class="credential-grid">
+                    <div class="credential-item" data-aos="fade-up">
+                        <div class="credential-icon"><i class="las la-award"></i></div>
+                        <div>
+                            <h5>Databricks Certified Data Engineer Associate</h5>
+                            <p>Databricks</p>
                         </div>
                     </div>
 
-                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-                        <div class="review shadow-effect bg-base p-4 rounded-4 h-100">
-                            <p class="my-3">Validated expertise in designing, building, and operating production data systems on Google Cloud.</p>
-                            <div class="person">
-                                <span class="credential-label">GOOGLE CLOUD</span>
-                                <h5 class="mt-2 mb-1">Professional Data Engineer</h5>
-                                <p class="mb-0">Google Cloud certification</p>
-                            </div>
+                    <div class="credential-item" data-aos="fade-up" data-aos-delay="150">
+                        <div class="credential-icon credential-icon-blue"><i class="las la-cloud"></i></div>
+                        <div>
+                            <h5>Professional Data Engineer</h5>
+                            <p>Google Cloud</p>
                         </div>
                     </div>
 
-                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="600">
-                        <div class="review shadow-effect bg-base p-4 rounded-4 h-100">
-                            <p class="my-3">Recognized for accelerated project delivery and consistent contributions to the team.</p>
-                            <div class="person">
-                                <h5 class="mb-0">Pat on the Back Award</h5>
-                                <p class="mb-0">Tredence</p>
-                            </div>
+                    <div class="credential-item" data-aos="fade-up">
+                        <div class="credential-icon credential-icon-green"><i class="las la-graduation-cap"></i></div>
+                        <div>
+                            <h5>Bachelor of Technology</h5>
+                            <p>National Institute of Technology, Durgapur · CGPA 8.77</p>
+                            <span class="credential-year">2021 – 2025</span>
                         </div>
                     </div>
 
-                    <div class="col-md-4" data-aos="fade-up">
-                        <div class="review shadow-effect bg-base p-4 rounded-4 h-100">
-                            <p class="my-3">Received a Hi-Five Award for high-impact collaboration and execution.</p>
-                            <div class="person">
-                                <h5 class="mb-0">Hi-Five Award</h5>
-                                <p class="mb-0">Tredence</p>
-                            </div>
+                    <div class="credential-item" data-aos="fade-up" data-aos-delay="150">
+                        <div class="credential-icon credential-icon-gold"><i class="las la-medal"></i></div>
+                        <div>
+                            <h5>Pat on the Back Award</h5>
+                            <p>Tredence</p>
                         </div>
                     </div>
 
-                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-                        <div class="review shadow-effect bg-base p-4 rounded-4 h-100">
-                            <p class="my-3">B.Tech degree completed with a strong overall academic record.</p>
-                            <div class="person">
-                                <h5 class="mb-0">CGPA: 8.77</h5>
-                                <p class="mb-0">NIT Durgapur | 2021 - 2025</p>
-                            </div>
+                    <div class="credential-item" data-aos="fade-up">
+                        <div class="credential-icon credential-icon-gold"><i class="las la-trophy"></i></div>
+                        <div>
+                            <h5>Hi-Five Award</h5>
+                            <p>Tredence</p>
                         </div>
                     </div>
-
                 </div>
 
             </div>
